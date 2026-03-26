@@ -10,13 +10,12 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
 authors = [
-    {name = "Manus AI", email = "contact@manus.im"},
+    {name = "v-mdev", email = "v.mdeve.ops@gmail.com"},
 ]
-keywords = ["langextract", "fastchat", "llm", "nlp", "extraction", "inference"]
+keywords = ["langextract", "fastchat", "llm", "nlp", "extraction", "inference", "google", "plugin", "python"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
